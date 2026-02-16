@@ -1,0 +1,3 @@
+/home/jayanth/projects/WaveForge/build/CMakeFiles/waveforge.dir
+/home/jayanth/projects/WaveForge/build/CMakeFiles/edit_cache.dir
+/home/jayanth/projects/WaveForge/build/CMakeFiles/rebuild_cache.dir
